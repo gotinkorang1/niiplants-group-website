@@ -21,7 +21,7 @@ Nii Plants Group is made up of eight companies:
 | Automotive | NPL Automobile | — (no site yet) | To build in full on group site |
 | Food | Puffs Ghana | [puffghana.com](https://puffghana.com/) | Did not load during my check — verify it's currently live |
 | Vehicle Leasing | Plants Greene Leasing | [plantsgreeneleasing.com](https://plantsgreeneleasing.com/) | Live |
-| Office Supplies | Papersource | — (no site yet) | To build in full on group site |
+| Office Supplies | PaperSource | [papersourcegh.com](https://www.papersourcegh.com/) | Live |
 
 Several of these companies are naturally adjacent (Nii Plants and Car Rentals ↔
 Plants Greene Leasing ↔ NPL Automobile; Trivoxo ↔ Plantsville Residences;
@@ -116,8 +116,8 @@ and homepage IA, not by diluting either experience.
 - Not attempting to duplicate booking/transaction flows that already exist on
   a subsidiary's own site. Confirmed architecture: **hub-and-spoke** — the
   group site gives Nii Plants and Car Rentals, Nii Plants Logistics, Trivoxo,
-  Puffs Ghana, and Plants Greene Leasing an overview section that links out
-  to their existing live domains for full detail/booking. Plantsville
-  Residences, NPL Automobile, and Papersource have no existing site, so they
-  get complete, self-contained pages on the group site. See
+  Puffs Ghana, Plants Greene Leasing, and PaperSource an overview section that
+  links out to their existing live domains for full detail/booking. Plantsville
+  Residences and NPL Automobile have no existing site, so they get complete,
+  self-contained pages on the group site. See
   [05-pages.md](05-pages.md) for the page-level detail.

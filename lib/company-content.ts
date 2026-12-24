@@ -415,20 +415,26 @@ export const companyDetails: Record<string, CompanyDetail> = {
   "office-supplies": {
     slug: "office-supplies",
     intro:
-      "Papersource keeps offices, schools, and institutions stocked — stationery, printing consumables, filing systems, and equipment — with the procurement discipline corporate buyers expect. One supplier instead of five, consolidated invoicing instead of scattered receipts, and delivery backed by our own logistics network.",
-    servicesLabel: "Services",
+      "PaperSource supplies the everyday essentials of a working day — paper, writing tools, filing, and office equipment — to offices, schools, organisations, and households. Buy items individually, or request a quote for a bulk order.",
+    servicesLabel: "Product ranges",
     services: [
-      "Office stationery",
-      "Printing supplies",
-      "Corporate procurement",
-      "School supplies",
+      "Paper & printing",
+      "Writing & marking",
+      "Filing & organisation",
       "Office equipment",
+      "School supplies",
+      "Arts & crafts",
+      "Desk accessories",
+      "Books & notebooks",
     ],
     highlights: [
-      "One accountable supplier for stationery, print consumables, and equipment",
-      "Recurring supply schedules so stock arrives before you run out",
-      "Delivery across Accra and nationwide via Nii Plants Logistics",
+      "Retail ordering and bulk quotes from one supplier",
+      "Delivery across Accra and Tema, with nationwide supply on request",
+      "Free shop pickup",
     ],
+    location: "Kanda · Asylum Down, Accra",
+    phones: ["0555 001 313", "0552 767 156"],
+    email: "info@papersourcegh.com",
     heroImage: {
       src: "/photos/supplies-notebooks.jpg",
       alt: "Stacked notebooks and stationery supplies",
@@ -447,32 +453,22 @@ export const companyDetails: Record<string, CompanyDetail> = {
     ],
     faqs: [
       {
-        question: "Do you supply businesses on account?",
-        answer:
-          "Yes. Corporate and institutional clients can order on agreed terms with consolidated invoicing rather than paying per order.",
-      },
-      {
         question: "What do you supply?",
         answer:
-          "Office stationery, printing consumables, filing and document storage, school supplies, and office equipment. If you need something not listed, ask — we source to order.",
+          "Paper and printing, writing and marking, filing, office equipment, school supplies, arts and crafts, desk accessories, books, and general supplies.",
       },
       {
-        question: "Can you deliver to our offices?",
+        question: "Where do you deliver?",
         answer:
-          "Yes. Delivery across Accra and nationwide is supported by Nii Plants Logistics, part of the same group.",
+          "Accra and Tema, with nationwide supply on request. Free shop pickup is also available.",
       },
       {
-        question: "Do you handle bulk or recurring orders?",
+        question: "How do I place a bulk order?",
         answer:
-          "Yes. Recurring supply schedules can be set up so stock arrives on a regular cycle without re-ordering each time.",
-      },
-      {
-        question: "How do I request a quote?",
-        answer:
-          "Send us your item list and quantities through the contact form and we will return a written quotation.",
+          "Request a quote on the PaperSource website. For questions about a quote, you can also reach the team on WhatsApp.",
       },
     ],
-    ctaLabel: "Request a quote",
+    ctaLabel: "Visit PaperSource",
     crossLinks: ["logistics", "travel"],
   },
 };

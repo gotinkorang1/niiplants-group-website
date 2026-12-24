@@ -18,7 +18,7 @@ the group site instead, since they have nowhere else to send anyone.
 | NPL Automobile | Full page (no existing site) |
 | Puffs Ghana | Overview → links out to [puffghana.com](https://puffghana.com/) *(confirm the domain is currently live before launch — it didn't load during my check)* |
 | Plants Greene Leasing | Overview → links out to [plantsgreeneleasing.com](https://plantsgreeneleasing.com/) |
-| Papersource | Full page (no existing site) |
+| PaperSource | Overview → links out to [papersourcegh.com](https://www.papersourcegh.com/) |
 
 ## Top-level sitemap
 
@@ -35,7 +35,7 @@ the group site instead, since they have nowhere else to send anyone.
 │   ├── automotive/              (full page — NPL Automobile)
 │   ├── food/                    (overview + link out — Puffs Ghana)
 │   ├── vehicle-leasing/         (overview + link out — Plants Greene Leasing)
-│   └── office-supplies/         (full page — Papersource)
+│   └── office-supplies/         (overview + link out — PaperSource)
 ├── newsroom/                   (Group news, press, announcements)
 │   └── [slug]/                 (individual article)
 ├── careers/                    (Group-wide careers, culture, open roles if any)
@@ -87,7 +87,7 @@ Leasing") — only the URL slug is generic.
 
 ### Subsidiary page, type A — overview + link out (`/companies/[sector]/`)
 Applies to: Nii Plants and Car Rentals, Nii Plants Logistics, Trivoxo,
-Puffs Ghana, Plants Greene Leasing.
+Puffs Ghana, Plants Greene Leasing, PaperSource.
 - **Purpose**: Establish group endorsement and give enough real
   information to be useful and to rank on its own for category+local
   search, then hand the visitor off to the existing site for booking/
@@ -113,8 +113,8 @@ Puffs Ghana, Plants Greene Leasing.
   7. Footer (shared global component).
 
 ### Subsidiary page, type B — full page (`/companies/[sector]/`)
-Applies to: Plantsville Residences, NPL Automobile, Papersource — none of
-these have an existing site, so this page is their real, complete
+Applies to: Plantsville Residences, NPL Automobile — neither of
+these has an existing site, so this page is their real, complete
 destination.
 - **Purpose**: Be the actual sales/info page for a company with no other
   web presence.
@@ -125,16 +125,15 @@ destination.
   3. Services/offering grid — e.g. Plantsville Residences: the 5 units
      with their confirmed amenities (see
      [04-content.md](04-content.md#plantsville-residences--confirmed-detail));
-     NPL Automobile: repair/maintenance service categories; Papersource:
-     product/procurement categories.
+     NPL Automobile: repair/maintenance service categories.
   4. Proof — stats, gallery, or testimonial specific to this company.
   5. How to engage — for these three, this must be a real in-page contact
      path (form, phone, email) since there's no external site to send
      anyone to.
   6. Cross-links — 1–2 adjacent companies.
   7. Footer (shared global component).
-- **CTA**: "Enquire," "Book a stay" (Plantsville), "Request service" (NPL
-  Automobile), or "Request a quote" (Papersource).
+- **CTA**: "Enquire," "Book a stay" (Plantsville), or "Request service" (NPL
+  Automobile).
 
 > **[TBD — client input]**: for the three full-page companies, what's the
 > actual enquiry mechanism — a contact form emailing a specific inbox, a

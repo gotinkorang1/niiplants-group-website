@@ -91,10 +91,10 @@
 ## Open decisions blocking full plan confidence
 
 **Resolved**: site architecture is **hub-and-spoke** — overview + link-out
-pages for the 5 companies with existing sites (Nii Plants and Car Rentals,
-Nii Plants Logistics, Trivoxo, Puffs Ghana, Plants Greene Leasing), full
-self-contained pages for the 3 that don't (Plantsville Residences, NPL
-Automobile, Papersource). See [05-pages.md](05-pages.md).
+pages for the 6 companies with existing sites (Nii Plants and Car Rentals,
+Nii Plants Logistics, Trivoxo, Puffs Ghana, Plants Greene Leasing,
+PaperSource), full self-contained pages for the 2 that don't (Plantsville
+Residences, NPL Automobile). See [05-pages.md](05-pages.md).
 
 Still open — flagged inline in the relevant doc:
 1. Legal/factual details of the group and remaining subsidiary facts (01)
