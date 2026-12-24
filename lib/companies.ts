@@ -99,12 +99,14 @@ export const companies: Company[] = [
   },
   {
     slug: "office-supplies",
-    name: "Papersource",
+    name: "PaperSource",
     sector: "Office Supplies",
     group: "business-services",
-    descriptor: "Procurement of office equipment and stationery for businesses and institutions.",
-    pageType: "internal",
+    descriptor: "Office stationery and workplace supplies for businesses, schools, and households.",
+    pageType: "external",
+    externalUrl: "https://www.papersourcegh.com",
     tint: "office",
+    logo: "/logo/papersource.png",
   },
 ];
 

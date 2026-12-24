@@ -7,8 +7,7 @@ import { companies } from "@/lib/companies";
 /**
  * Real subsidiary logos, taken from the companies list so new logos appear
  * here automatically — static grid, grayscale by default, color on hover
- * (docs/06-components.md: no auto-scrolling marquee). Papersource's logo is
- * still pending from the client.
+ * (docs/06-components.md: no auto-scrolling marquee).
  */
 const logos = companies.flatMap((company) =>
   company.logo ? [{ src: company.logo, alt: company.name }] : [],

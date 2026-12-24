@@ -144,7 +144,7 @@ const items: GalleryItem[] = [
   {
     src: "/photos/supplies-notebooks.jpg",
     alt: "Stacked notebooks and stationery",
-    caption: "Stationery and office supplies — Papersource",
+    caption: "Stationery and office supplies — PaperSource",
     category: "business",
     categoryLabel: "Business Services",
   },
